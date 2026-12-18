@@ -7,6 +7,6 @@ App para projetos de microgeração fotovoltaica para protocolo na Energisa MT.
 - O app só funciona com licença liberada pela ALM Engenharia.
 - O Windows pode mostrar o aviso do SmartScreen: clique em *Mais informações* → *Executar assim mesmo*.
 
-Versão atual: **1.4.7**
+Versão atual: **1.4.8**
 
 Contato: comercial@almengenhariaeconsultoria.com.br · (65) 9 8454-4120
